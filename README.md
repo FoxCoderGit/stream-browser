@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/banner.svg" alt="stream-browser banner" width="100%"></p>
 
+<p align="center">🌐 <a href="README.md">English</a> · <a href="README.ru.md">Русский</a></p>
+
 <h1 align="center">Stream Browser</h1>
 
 <p align="center"><strong>Pre-release Android browser on GeckoView that detects page media and downloads video in the background, including HLS/DASH via yt-dlp.</strong></p>
